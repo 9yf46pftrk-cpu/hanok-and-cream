@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace https://example.com with the production SITE_URL. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hanok &amp; Cream — Korean Café, Dessert &amp; Traditional Tea</title>
+    <link>https://example.com/</link>
+    <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>English guides to Seoul café neighbourhoods, Korean desserts, traditional tea, and hangwa sweets.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Seoul Café Neighbourhood Guide: Where to Drink Coffee, Eat Cake, and Slow Down</title>
+      <link>https://example.com/articles/seoul-cafe-neighborhood-guide.html</link>
+      <guid isPermaLink="true">https://example.com/articles/seoul-cafe-neighborhood-guide.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>Seongsu roasteries, Ikseon-dong hanok dessert bars, Yeonnam cake shops and more — a neighbourhood-by-neighbourhood guide to Seoul cafés, with prices, routes, and etiquette.</description>
+      <category>Cafés</category>
+    </item>
+    <item>
+      <title>Korean Traditional Tea &amp; Hangwa Guide: Omija, Ssanghwa, Yakgwa and Where to Try Them</title>
+      <link>https://example.com/articles/korean-traditional-tea-hangwa-guide.html</link>
+      <guid isPermaLink="true">https://example.com/articles/korean-traditional-tea-hangwa-guide.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>A friendly guide to Korean traditional drinks and hangwa sweets — omija, sujeonggwa, ssanghwa, yakgwa, yugwa and dasik — with prices, phrases, pairings, and allergy cautions.</description>
+      <category>Traditional Tea</category>
+    </item>
+  </channel>
+</rss>
